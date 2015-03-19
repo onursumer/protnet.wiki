@@ -33,7 +33,7 @@ Currently, there are 3 main visualization options: **Default**, **Custom**, and 
 
 # Visualizing A Network Under The Upload Tab
 
-  * First you have to select a tab delimited data matrix file to upload. See DataMatrixFileFormat for details.
+  * First you have to select a tab delimited data matrix file to upload. See [[Data Matrix File Format|Data-Matrix-File-Format]] for details.
 <br>![](https://github.com/onursumer/protnet/blob/master/documentation/301-upload_tab.png)
   * Once you select the data matrix file to upload, select a **Method** and set the **Number of Edges**.
   * Press the **Visualize** button. This will generate the network for the provided data matrix.
