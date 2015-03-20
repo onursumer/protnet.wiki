@@ -1,10 +1,10 @@
-# Introduction
+## Introduction ##
 
 **ProtNet** is a graph visualization tool for Cancer Proteomic Networks.
 
 Currently, there are 3 main visualization options: **Default**, **Custom**, and **Upload**. You can switch between the options via the tabbed panel on the right hand side.
 
-# Visualizing A Network Under The Default Tab
+## Visualizing A Network Under The Default Tab ##
 
   * Select a **Cancer Study** via the corresponding drop down menu.
 <br>![](https://github.com/onursumer/protnet/blob/master/documentation/101-default_cancer_study.png)
@@ -17,7 +17,7 @@ Currently, there are 3 main visualization options: **Default**, **Custom**, and 
 ![](https://github.com/onursumer/protnet/blob/master/documentation/103-edge_sign.png)
 ![](https://github.com/onursumer/protnet/blob/master/documentation/104-node_label.png)
 
-# Visualizing A Network Under The Custom Tab
+## Visualizing A Network Under The Custom Tab ##
 
   * First you have to specify a list of **Samples**. Easiest way to obtain a custom list of samples is to get it from cBio Portal web page.
     * Go to www.cbioportal.org
@@ -31,7 +31,7 @@ Currently, there are 3 main visualization options: **Default**, **Custom**, and 
   * Press the **Visualize** button. This will generate the custom network for the specified list of samples and the method.
   * Similar to the default tab, you can change edge coloring and node labels by using the corresponding menus.
 
-# Visualizing A Network Under The Upload Tab
+## Visualizing A Network Under The Upload Tab ##
 
   * First you have to select a tab delimited data matrix file to upload. See [[Data Matrix File Format|Data-Matrix-File-Format]] for details.
 <br>![](https://github.com/onursumer/protnet/blob/master/documentation/301-upload_tab.png)
