@@ -1,10 +1,10 @@
-# Introduction
+## Introduction ##
 
 Currently, ProtNet allows users to upload their own data matrix files as tab delimited plain text files.
 
 The first row of the file should be the gene/prot names. And, the first column should be sample ids. Below you can find an example data matrix file in plain text format.
 
-# Example Data Matrix File
+## Example Data Matrix File ##
 
 <pre>
 SampleID	Akt	Akt_pS473	Akt_pT308	AMPK_alpha	AMPK_pT172
