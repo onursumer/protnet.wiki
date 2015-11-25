@@ -37,3 +37,8 @@ Currently, there are 3 main visualization options: **Default**, **Custom**, and 
 <br>![](https://github.com/onursumer/protnet/blob/master/documentation/301-upload_tab.png)
   * Once you select the data matrix file to upload, select a **Method** and set the **Number of Edges**.
   * Press the **Visualize** button. This will generate the network for the provided data matrix.
+
+## Performing Search On The Visible Network ##
+
+You can search for a specific gene or protein within the visible network. Simply enter the gene or protein name into the search box located on top of the network view, and press the button or the enter key. Matching genes or proteins is highlighted with a different color.
+<br>![](https://github.com/onursumer/protnet/blob/master/documentation/401-find_in_network.png)
